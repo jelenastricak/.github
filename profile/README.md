@@ -21,11 +21,12 @@ I also co-founded [Solmint](https://solmint.dev), a no-code Solana token launche
 
 ## Work and projects
 
-- **Raptor Labs** - Product and software company: [raptorlabs.dev](https://raptorlabs.dev)
+- **RaptorLabs** - Product and software company: [raptorlabs.dev](https://raptorlabs.dev)
 - **CyberLink Security** - [cyberlinksec.com](https://cyberlinksec.com)
 - **ResponseRed** - [responsered.com](https://responsered.com)
 - **Solmint** - No-code Solana token launcher: [solmint.dev](https://solmint.dev)
 - **Startup Accelerator** - Community project: [startupaccelerator.dev](https://startupaccelerator.dev)
+- **Vectorizer** - [vectorizer.dev](https://vectorizer.dev)
 
 ## Connect
 
